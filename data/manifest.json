@@ -1,91 +1,21 @@
 {
-  "updated_at_utc": "2026-11-28T03:41:14.778339+00:00",
-  "stream_count": 12,
-  "events": 12,
+  "updated_at_utc": "2026-11-28T20:42:19.694579+00:00",
+  "stream_count": 2,
+  "events": 2,
   "entries": [
     {
-      "title": "Air Force vs. New Mexico",
-      "url": "https://admin2.formaturamaxi.com.br/ncaa6.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/airforcevsnewmexico.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-6"
+      "title": "Nice vs. Troyes",
+      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8",
+      "category": "Soccer",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/nicevstroyes.png",
+      "source_page": "https://roxiestreams.info/soccer-streams-19"
     },
     {
-      "title": "Buffalo vs. Akron",
-      "url": "https://admin2.formaturamaxi.com.br/ncaa4.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalovsakron.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-4"
-    },
-    {
-      "title": "Minnesota vs. Wisconsin",
-      "url": "https://admin2.formaturamaxi.com.br/ncaa7.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/minnesotavswisconsin.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-7"
-    },
-    {
-      "title": "Toledo vs. Ohio",
-      "url": "https://admin2.formaturamaxi.com.br/ncaa5.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/toledovsohio.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-5"
-    },
-    {
-      "title": "West Virginia vs. Utah",
-      "url": "https://admin.formaturamaxi.com.br/ncaa8.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/westvirginiavsutah.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-8"
-    },
-    {
-      "title": "Colorado Avalanche vs. Minnesota Wild",
-      "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/coloradoavalanchevsminnesotawild.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-9"
-    },
-    {
-      "title": "Detroit Red Wings vs. Columbus Blue Jackets",
-      "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/detroitredwingsvscolumbusbluejackets.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-8"
-    },
-    {
-      "title": "Florida Panthers vs. Washington Capitals",
-      "url": "https://admin2.formaturamaxi.com.br/nhl7.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/floridapanthersvswashingtoncapitals.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-7"
-    },
-    {
-      "title": "Los Angeles Kings vs. Anaheim Ducks",
-      "url": "https://admin2.formaturamaxi.com.br/nhl10.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/losangeleskingsvsanaheimducks.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-10"
-    },
-    {
-      "title": "Ottawa Senators vs. Tampa Bay Lightning",
-      "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ottawasenatorsvstampabaylightning.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-5"
-    },
-    {
-      "title": "Pittsburgh Penguins vs. Buffalo Sabres",
-      "url": "https://tedesco.formaturamaxi.com.br/nhl12.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/pittsburghpenguinsvsbuffalosabres.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-12"
-    },
-    {
-      "title": "Utah Mammoth vs. Nashville Predators",
-      "url": "https://admin2.formaturamaxi.com.br/nhl3.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/utahmammothvsnashvillepredators.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-3"
+      "title": "Zamalek vs. Club Africain",
+      "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+      "category": "Soccer",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/zamalekvsclubafricain.png",
+      "source_page": "https://roxiestreams.info/soccer-streams-13"
     }
   ]
 }
