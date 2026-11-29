@@ -1,5 +1,41 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Baylor vs. Houston" tvg-id="baylorvshouston" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/baylorvshouston.png" group-title="NFL",Baylor vs. Houston
+https://admin.formaturamaxi.com.br/ncaa4.m3u8
+#EXTINF:-1 tvg-name="Michigan State vs. Rutgers" tvg-id="michiganstatevsrutgers" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/michiganstatevsrutgers.png" group-title="NFL",Michigan State vs. Rutgers
+https://admin2.formaturamaxi.com.br/ncaa9.m3u8
+#EXTINF:-1 tvg-name="Nevada vs. UNLV" tvg-id="nevadavsunlv" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/nevadavsunlv.png" group-title="NFL",Nevada vs. UNLV
+https://tedesco.formaturamaxi.com.br/ncaa7.m3u8
+#EXTINF:-1 tvg-name="Oregon State vs. Fresno State" tvg-id="oregonstatevsfresnostate" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/oregonstatevsfresnostate.png" group-title="NFL",Oregon State vs. Fresno State
+https://admin2.formaturamaxi.com.br/ncaa12.m3u8
+#EXTINF:-1 tvg-name="Pittsburgh vs. California" tvg-id="pittsburghvscalifornia" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/pittsburghvscalifornia.png" group-title="NFL",Pittsburgh vs. California
+https://admin2.formaturamaxi.com.br/ncaa5.m3u8
+#EXTINF:-1 tvg-name="Purdue vs. Indiana" tvg-id="purduevsindiana" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/purduevsindiana.png" group-title="NFL",Purdue vs. Indiana
+https://admin2.formaturamaxi.com.br/ncaa6.m3u8
+#EXTINF:-1 tvg-name="Texas State vs. Utah State" tvg-id="texasstatevsutahstate" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/texasstatevsutahstate.png" group-title="NFL",Texas State vs. Utah State
+https://admin2.formaturamaxi.com.br/ncaa14.m3u8
+#EXTINF:-1 tvg-name="UAB vs. North Texas" tvg-id="uabvsnorthtexas" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/uabvsnorthtexas.png" group-title="NFL",UAB vs. North Texas
+https://admin2.formaturamaxi.com.br/ncaa8.m3u8
+#EXTINF:-1 tvg-name="UCF vs. Colorado" tvg-id="ucfvscolorado" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ucfvscolorado.png" group-title="NFL",UCF vs. Colorado
+https://admin2.formaturamaxi.com.br/ncaa11.m3u8
+#EXTINF:-1 tvg-name="USC vs. UCLA" tvg-id="uscvsucla" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/uscvsucla.png" group-title="NFL",USC vs. UCLA
+https://admin2.formaturamaxi.com.br/ncaa13.m3u8
+#EXTINF:-1 tvg-name="Washington vs. Oregon" tvg-id="washingtonvsoregon" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtonvsoregon.png" group-title="NFL",Washington vs. Oregon
+https://admin2.formaturamaxi.com.br/ncaa15.m3u8
+#EXTINF:-1 tvg-name="Anaheim Ducks vs. Los Angeles Kings" tvg-id="anaheimducksvslosangeleskings" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/anaheimducksvslosangeleskings.png" group-title="NHL",Anaheim Ducks vs. Los Angeles Kings
+https://admin2.formaturamaxi.com.br/nhl12.m3u8
+#EXTINF:-1 tvg-name="Calgary Flames vs. New York Rangers" tvg-id="calgaryflamesvsnewyorkrangers" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/calgaryflamesvsnewyorkrangers.png" group-title="NHL",Calgary Flames vs. New York Rangers
+https://tedesco.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 tvg-name="Nashville Predators vs. Detroit Red Wings" tvg-id="nashvillepredatorsvsdetroitredwings" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/nashvillepredatorsvsdetroitredwings.png" group-title="NHL",Nashville Predators vs. Detroit Red Wings
+https://admin2.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 tvg-name="New York Islanders vs. Philadelphia Flyers" tvg-id="newyorkislandersvsphiladelphiaflyers" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/newyorkislandersvsphiladelphiaflyers.png" group-title="NHL",New York Islanders vs. Philadelphia Flyers
+https://admin2.formaturamaxi.com.br/nhl9.m3u8
+#EXTINF:-1 tvg-name="Ottawa Senators vs. Carolina Hurricanes" tvg-id="ottawasenatorsvscarolinahurricanes" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ottawasenatorsvscarolinahurricanes.png" group-title="NHL",Ottawa Senators vs. Carolina Hurricanes
+https://admin2.formaturamaxi.com.br/nhl7.m3u8
+#EXTINF:-1 tvg-name="San Jose Sharks vs. Colorado Avalanche" tvg-id="sanjosesharksvscoloradoavalanche" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/sanjosesharksvscoloradoavalanche.png" group-title="NHL",San Jose Sharks vs. Colorado Avalanche
+https://tedesco.formaturamaxi.com.br/nhl11.m3u8
+#EXTINF:-1 tvg-name="Toronto Maple Leafs vs. Pittsburgh Penguins" tvg-id="torontomapleleafsvspittsburghpenguins" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/torontomapleleafsvspittsburghpenguins.png" group-title="NHL",Toronto Maple Leafs vs. Pittsburgh Penguins
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
+#EXTINF:-1 tvg-name="Utah Mammoth vs. Dallas Stars" tvg-id="utahmammothvsdallasstars" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/utahmammothvsdallasstars.png" group-title="NHL",Utah Mammoth vs. Dallas Stars
+https://admin2.formaturamaxi.com.br/nhl10.m3u8
 #EXTINF:-1 tvg-name="Nice vs. Troyes" tvg-id="nicevstroyes" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/nicevstroyes.png" group-title="Soccer",Nice vs. Troyes
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8
-#EXTINF:-1 tvg-name="Zamalek vs. Club Africain" tvg-id="zamalekvsclubafricain" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/zamalekvsclubafricain.png" group-title="Soccer",Zamalek vs. Club Africain
-https://bein-esp-xumo.amagi.tv/playlist.m3u8
