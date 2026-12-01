@@ -1,3 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Corinthians vs. GrÃªmio" tvg-id="corinthiansvsgrmio" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/corinthiansvsgrmio.png" group-title="Soccer",Corinthians vs. GrÃªmio
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 tvg-name="Chicago Blackhawks vs. Winnipeg Jets" tvg-id="chicagoblackhawksvswinnipegjets" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chicagoblackhawksvswinnipegjets.png" group-title="NHL",Chicago Blackhawks vs. Winnipeg Jets
+https://admin2.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 tvg-name="Columbus Blue Jackets vs. Pittsburgh Penguins" tvg-id="columbusbluejacketsvspittsburghpenguins" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/columbusbluejacketsvspittsburghpenguins.png" group-title="NHL",Columbus Blue Jackets vs. Pittsburgh Penguins
+https://admin2.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 tvg-name="Montreal Canadiens vs. Utah Mammoth" tvg-id="montrealcanadiensvsutahmammoth" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/montrealcanadiensvsutahmammoth.png" group-title="NHL",Montreal Canadiens vs. Utah Mammoth
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
