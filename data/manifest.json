@@ -1,28 +1,42 @@
 {
-  "updated_at_utc": "2026-12-01T06:23:04.209753+00:00",
-  "stream_count": 3,
-  "events": 3,
+  "updated_at_utc": "2026-12-02T03:53:05.683375+00:00",
+  "stream_count": 5,
+  "events": 5,
   "entries": [
     {
-      "title": "Chicago Blackhawks vs. Winnipeg Jets",
-      "url": "https://admin2.formaturamaxi.com.br/nhl5.m3u8",
+      "title": "Buffalo Sabres vs. Edmonton Oilers",
+      "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
       "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chicagoblackhawksvswinnipegjets.png",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsedmontonoilers.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-6"
+    },
+    {
+      "title": "Colorado Avalanche vs. Boston Bruins",
+      "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
+      "category": "NHL",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/coloradoavalanchevsbostonbruins.png",
       "source_page": "https://roxiestreams.info/nhl-streams-5"
     },
     {
-      "title": "Columbus Blue Jackets vs. Pittsburgh Penguins",
-      "url": "https://admin2.formaturamaxi.com.br/nhl3.m3u8",
+      "title": "Dallas Stars vs. Seattle Kraken",
+      "url": "https://admin2.formaturamaxi.com.br/nhl7.m3u8",
       "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/columbusbluejacketsvspittsburghpenguins.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-3"
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/dallasstarsvsseattlekraken.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-7"
     },
     {
-      "title": "Montreal Canadiens vs. Utah Mammoth",
-      "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
+      "title": "Minnesota Wild vs. Anaheim Ducks",
+      "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
       "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/montrealcanadiensvsutahmammoth.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-6"
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/minnesotawildvsanaheimducks.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-8"
+    },
+    {
+      "title": "Vancouver Canucks vs. Washington Capitals",
+      "url": "https://tedesco.formaturamaxi.com.br/nhl3.m3u8",
+      "category": "NHL",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/vancouvercanucksvswashingtoncapitals.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-3"
     }
   ]
 }
