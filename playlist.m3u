@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Eibach Gateway Dirt Nationals - Race" tvg-id="eibachgatewaydirtnationalsrace" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/eibachgatewaydirtnationalsrace.png" group-title="Motorsports",Eibach Gateway Dirt Nationals - Race
+https://admin2.formaturamaxi.com.br/flo2.m3u8
 #EXTINF:-1 tvg-name="Snowball Derby" tvg-id="snowballderby" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png" group-title="Motorsports",Snowball Derby
 https://admin2.formaturamaxi.com.br/flo.m3u8
 #EXTINF:-1 tvg-name="Buffalo Sabres vs. Vancouver Canucks" tvg-id="buffalosabresvsvancouvercanucks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsvancouvercanucks.png" group-title="NHL",Buffalo Sabres vs. Vancouver Canucks
