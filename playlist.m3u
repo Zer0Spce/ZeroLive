@@ -1,3 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Winnipeg Jets vs. Utah Mammoth" tvg-id="winnipegjetsvsutahmammoth" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/winnipegjetsvsutahmammoth.png" group-title="NHL",Winnipeg Jets vs. Utah Mammoth
+#EXTINF:-1 tvg-name="Snowball Derby" tvg-id="snowballderby" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png" group-title="Motorsports",Snowball Derby
+https://admin2.formaturamaxi.com.br/flo.m3u8
+#EXTINF:-1 tvg-name="Buffalo Sabres vs. Calgary Flames" tvg-id="buffalosabresvscalgaryflames" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvscalgaryflames.png" group-title="NHL",Buffalo Sabres vs. Calgary Flames
+https://admin2.formaturamaxi.com.br/nhl8.m3u8
+#EXTINF:-1 tvg-name="Chicago Blackhawks vs. Nashville Predators" tvg-id="chicagoblackhawksvsnashvillepredators" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chicagoblackhawksvsnashvillepredators.png" group-title="NHL",Chicago Blackhawks vs. Nashville Predators
+https://admin2.formaturamaxi.com.br/nhl7.m3u8
+#EXTINF:-1 tvg-name="Colorado Avalanche vs. Detroit Red Wings" tvg-id="coloradoavalanchevsdetroitredwings" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/coloradoavalanchevsdetroitredwings.png" group-title="NHL",Colorado Avalanche vs. Detroit Red Wings
 https://tedesco.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 tvg-name="Columbus Blue Jackets vs. Carolina Hurricanes" tvg-id="columbusbluejacketsvscarolinahurricanes" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/columbusbluejacketsvscarolinahurricanes.png" group-title="NHL",Columbus Blue Jackets vs. Carolina Hurricanes
+https://admin2.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 tvg-name="Dallas Stars vs. Seattle Kraken" tvg-id="dallasstarsvsseattlekraken" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/dallasstarsvsseattlekraken.png" group-title="NHL",Dallas Stars vs. Seattle Kraken
+https://admin2.formaturamaxi.com.br/nhl10.m3u8
+#EXTINF:-1 tvg-name="Minnesota Wild vs. Los Angeles Kings" tvg-id="minnesotawildvslosangeleskings" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/minnesotawildvslosangeleskings.png" group-title="NHL",Minnesota Wild vs. Los Angeles Kings
+https://admin2.formaturamaxi.com.br/nhl12.m3u8
+#EXTINF:-1 tvg-name="New York Islanders vs. Philadelphia Flyers" tvg-id="newyorkislandersvsphiladelphiaflyers" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/newyorkislandersvsphiladelphiaflyers.png" group-title="NHL",New York Islanders vs. Philadelphia Flyers
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
+#EXTINF:-1 tvg-name="Utah Mammoth vs. Vegas Golden Knights" tvg-id="utahmammothvsvegasgoldenknights" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/utahmammothvsvegasgoldenknights.png" group-title="NHL",Utah Mammoth vs. Vegas Golden Knights
+https://tedesco.formaturamaxi.com.br/nhl11.m3u8
+#EXTINF:-1 tvg-name="Washington Capitals vs. Edmonton Oilers" tvg-id="washingtoncapitalsvsedmontonoilers" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtoncapitalsvsedmontonoilers.png" group-title="NHL",Washington Capitals vs. Edmonton Oilers
+https://admin2.formaturamaxi.com.br/nhl9.m3u8
