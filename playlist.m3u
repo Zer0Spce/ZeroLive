@@ -3,7 +3,11 @@
 https://admin2.formaturamaxi.com.br/flo2.m3u8
 #EXTINF:-1 tvg-name="Snowball Derby" tvg-id="snowballderby" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png" group-title="Motorsports",Snowball Derby
 https://admin2.formaturamaxi.com.br/flo.m3u8
+#EXTINF:-1 tvg-name="North Dakota State vs. New Mexico" tvg-id="northdakotastatevsnewmexico" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/northdakotastatevsnewmexico.png" group-title="NFL",North Dakota State vs. New Mexico
+https://admin2.formaturamaxi.com.br/ncaa5.m3u8
+#EXTINF:-1 tvg-name="San Diego State vs. Boise State" tvg-id="sandiegostatevsboisestate" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/sandiegostatevsboisestate.png" group-title="NFL",San Diego State vs. Boise State
+https://admin2.formaturamaxi.com.br/ncaa4.m3u8
 #EXTINF:-1 tvg-name="Buffalo Sabres vs. Vancouver Canucks" tvg-id="buffalosabresvsvancouvercanucks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsvancouvercanucks.png" group-title="NHL",Buffalo Sabres vs. Vancouver Canucks
 https://tedesco.formaturamaxi.com.br/nhl3.m3u8
-#EXTINF:-1 tvg-name="MC Alger vs. Zamalek" tvg-id="mcalgervszamalek" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/mcalgervszamalek.png" group-title="Soccer",MC Alger vs. Zamalek
+#EXTINF:-1 tvg-name="Wolverhampton Wanderers vs. Southampton" tvg-id="wolverhamptonwanderersvssouthampton" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/wolverhamptonwanderersvssouthampton.png" group-title="Soccer",Wolverhampton Wanderers vs. Southampton
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8
