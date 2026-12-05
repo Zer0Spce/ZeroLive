@@ -1,49 +1,21 @@
 {
-  "updated_at_utc": "2026-12-05T04:04:50.180216+00:00",
-  "stream_count": 6,
-  "events": 6,
+  "updated_at_utc": "2026-12-05T16:03:37.633485+00:00",
+  "stream_count": 2,
+  "events": 2,
   "entries": [
     {
-      "title": "Eibach Gateway Dirt Nationals - Race",
-      "url": "https://admin2.formaturamaxi.com.br/flo2.m3u8",
-      "category": "Motorsports",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/eibachgatewaydirtnationalsrace.png",
-      "source_page": "https://roxiestreams.info/floracing-2"
+      "title": "Monaco vs. Angers SCO",
+      "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+      "category": "Soccer",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/monacovsangerssco.png",
+      "source_page": "https://roxiestreams.info/soccer-streams-5"
     },
     {
-      "title": "Snowball Derby",
-      "url": "https://admin2.formaturamaxi.com.br/flo.m3u8",
-      "category": "Motorsports",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png",
-      "source_page": "https://roxiestreams.info/floracing-1"
-    },
-    {
-      "title": "North Dakota State vs. New Mexico",
-      "url": "https://admin2.formaturamaxi.com.br/ncaa5.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/northdakotastatevsnewmexico.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-5"
-    },
-    {
-      "title": "San Diego State vs. Boise State",
-      "url": "https://admin2.formaturamaxi.com.br/ncaa4.m3u8",
-      "category": "NFL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/sandiegostatevsboisestate.png",
-      "source_page": "https://roxiestreams.info/ncaa-streams-4"
-    },
-    {
-      "title": "Buffalo Sabres vs. Vancouver Canucks",
-      "url": "https://tedesco.formaturamaxi.com.br/nhl3.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsvancouvercanucks.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-3"
-    },
-    {
-      "title": "Wolverhampton Wanderers vs. Southampton",
+      "title": "Strasbourg vs. Lorient",
       "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8",
       "category": "Soccer",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/wolverhamptonwanderersvssouthampton.png",
-      "source_page": "https://roxiestreams.info/soccer-streams-3"
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/strasbourgvslorient.png",
+      "source_page": "https://roxiestreams.info/soccer-streams-15"
     }
   ]
 }
