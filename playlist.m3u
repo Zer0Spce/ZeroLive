@@ -1,4 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Eibach Gateway Dirt Nationals - Race" tvg-id="eibachgatewaydirtnationalsrace" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/eibachgatewaydirtnationalsrace.png" group-title="Motorsports",Eibach Gateway Dirt Nationals - Race
+https://admin2.formaturamaxi.com.br/flo.m3u8
+#EXTINF:-1 tvg-name="Colorado Avalanche vs. New York Rangers" tvg-id="coloradoavalanchevsnewyorkrangers" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/coloradoavalanchevsnewyorkrangers.png" group-title="NHL",Colorado Avalanche vs. New York Rangers
+https://admin2.formaturamaxi.com.br/nhl7.m3u8
+#EXTINF:-1 tvg-name="Columbus Blue Jackets vs. Nashville Predators" tvg-id="columbusbluejacketsvsnashvillepredators" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/columbusbluejacketsvsnashvillepredators.png" group-title="NHL",Columbus Blue Jackets vs. Nashville Predators
+https://admin.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 tvg-name="Dallas Stars vs. Vancouver Canucks" tvg-id="dallasstarsvsvancouvercanucks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/dallasstarsvsvancouvercanucks.png" group-title="NHL",Dallas Stars vs. Vancouver Canucks
+https://admin2.formaturamaxi.com.br/nhl8.m3u8
+#EXTINF:-1 tvg-name="Tampa Bay Lightning vs. Ottawa Senators" tvg-id="tampabaylightningvsottawasenators" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/tampabaylightningvsottawasenators.png" group-title="NHL",Tampa Bay Lightning vs. Ottawa Senators
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
+#EXTINF:-1 tvg-name="Washington Capitals vs. Calgary Flames" tvg-id="washingtoncapitalsvscalgaryflames" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtoncapitalsvscalgaryflames.png" group-title="NHL",Washington Capitals vs. Calgary Flames
+https://tedesco.formaturamaxi.com.br/nhl5.m3u8
+#EXTINF:-1 tvg-name="Winnipeg Jets vs. Vegas Golden Knights" tvg-id="winnipegjetsvsvegasgoldenknights" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/winnipegjetsvsvegasgoldenknights.png" group-title="NHL",Winnipeg Jets vs. Vegas Golden Knights
+https://admin2.formaturamaxi.com.br/nhl9.m3u8
+#EXTINF:-1 tvg-name="Lens vs. Le Havre" tvg-id="lensvslehavre" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/lensvslehavre.png" group-title="Soccer",Lens vs. Le Havre
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Monaco vs. Angers SCO" tvg-id="monacovsangerssco" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/monacovsangerssco.png" group-title="Soccer",Monaco vs. Angers SCO
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Strasbourg vs. Lorient" tvg-id="strasbourgvslorient" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/strasbourgvslorient.png" group-title="Soccer",Strasbourg vs. Lorient
