@@ -1,21 +1,35 @@
 {
-  "updated_at_utc": "2026-12-06T18:27:43.401014+00:00",
-  "stream_count": 2,
-  "events": 2,
+  "updated_at_utc": "2026-12-07T01:40:38.544916+00:00",
+  "stream_count": 4,
+  "events": 4,
   "entries": [
     {
-      "title": "Chivas vs. Monterrey",
-      "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
-      "category": "Soccer",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chivasvsmonterrey.png",
-      "source_page": "https://roxiestreams.info/soccer-streams-21"
+      "title": "Snowball Derby",
+      "url": "https://admin2.formaturamaxi.com.br/flo.m3u8",
+      "category": "Motorsports",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png",
+      "source_page": "https://roxiestreams.info/floracing-1"
     },
     {
-      "title": "Milan vs. Parma",
-      "url": "https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8",
-      "category": "Soccer",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/milanvsparma.png",
-      "source_page": "https://roxiestreams.info/soccer-streams-15"
+      "title": "Buffalo Sabres vs. Seattle Kraken",
+      "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
+      "category": "NHL",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsseattlekraken.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-6"
+    },
+    {
+      "title": "Ottawa Senators vs. Montreal Canadiens",
+      "url": "https://admin2.formaturamaxi.com.br/nhl3.m3u8",
+      "category": "NHL",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ottawasenatorsvsmontrealcanadiens.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-3"
+    },
+    {
+      "title": "Winnipeg Jets vs. Anaheim Ducks",
+      "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
+      "category": "NHL",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/winnipegjetsvsanaheimducks.png",
+      "source_page": "https://roxiestreams.info/nhl-streams-5"
     }
   ]
 }

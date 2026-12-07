@@ -1,5 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Chivas vs. Monterrey" tvg-id="chivasvsmonterrey" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chivasvsmonterrey.png" group-title="Soccer",Chivas vs. Monterrey
-https://bein-esp-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Milan vs. Parma" tvg-id="milanvsparma" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/milanvsparma.png" group-title="Soccer",Milan vs. Parma
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 tvg-name="Snowball Derby" tvg-id="snowballderby" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png" group-title="Motorsports",Snowball Derby
+https://admin2.formaturamaxi.com.br/flo.m3u8
+#EXTINF:-1 tvg-name="Buffalo Sabres vs. Seattle Kraken" tvg-id="buffalosabresvsseattlekraken" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsseattlekraken.png" group-title="NHL",Buffalo Sabres vs. Seattle Kraken
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
+#EXTINF:-1 tvg-name="Ottawa Senators vs. Montreal Canadiens" tvg-id="ottawasenatorsvsmontrealcanadiens" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ottawasenatorsvsmontrealcanadiens.png" group-title="NHL",Ottawa Senators vs. Montreal Canadiens
+https://admin2.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 tvg-name="Winnipeg Jets vs. Anaheim Ducks" tvg-id="winnipegjetsvsanaheimducks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/winnipegjetsvsanaheimducks.png" group-title="NHL",Winnipeg Jets vs. Anaheim Ducks
+https://tedesco.formaturamaxi.com.br/nhl5.m3u8
