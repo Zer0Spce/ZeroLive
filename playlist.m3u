@@ -1,9 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Snowball Derby" tvg-id="snowballderby" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png" group-title="Motorsports",Snowball Derby
-https://admin2.formaturamaxi.com.br/flo.m3u8
-#EXTINF:-1 tvg-name="Buffalo Sabres vs. Seattle Kraken" tvg-id="buffalosabresvsseattlekraken" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsseattlekraken.png" group-title="NHL",Buffalo Sabres vs. Seattle Kraken
-https://admin2.formaturamaxi.com.br/nhl6.m3u8
-#EXTINF:-1 tvg-name="Ottawa Senators vs. Montreal Canadiens" tvg-id="ottawasenatorsvsmontrealcanadiens" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ottawasenatorsvsmontrealcanadiens.png" group-title="NHL",Ottawa Senators vs. Montreal Canadiens
+#EXTINF:-1 tvg-name="Washington Capitals vs. Vancouver Canucks" tvg-id="washingtoncapitalsvsvancouvercanucks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtoncapitalsvsvancouvercanucks.png" group-title="NHL",Washington Capitals vs. Vancouver Canucks
 https://admin2.formaturamaxi.com.br/nhl3.m3u8
-#EXTINF:-1 tvg-name="Winnipeg Jets vs. Anaheim Ducks" tvg-id="winnipegjetsvsanaheimducks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/winnipegjetsvsanaheimducks.png" group-title="NHL",Winnipeg Jets vs. Anaheim Ducks
-https://tedesco.formaturamaxi.com.br/nhl5.m3u8

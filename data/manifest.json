@@ -1,35 +1,14 @@
 {
-  "updated_at_utc": "2026-12-07T01:40:38.544916+00:00",
-  "stream_count": 4,
-  "events": 4,
+  "updated_at_utc": "2026-12-08T02:44:28.852591+00:00",
+  "stream_count": 1,
+  "events": 1,
   "entries": [
     {
-      "title": "Snowball Derby",
-      "url": "https://admin2.formaturamaxi.com.br/flo.m3u8",
-      "category": "Motorsports",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/snowballderby.png",
-      "source_page": "https://roxiestreams.info/floracing-1"
-    },
-    {
-      "title": "Buffalo Sabres vs. Seattle Kraken",
-      "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/buffalosabresvsseattlekraken.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-6"
-    },
-    {
-      "title": "Ottawa Senators vs. Montreal Canadiens",
+      "title": "Washington Capitals vs. Vancouver Canucks",
       "url": "https://admin2.formaturamaxi.com.br/nhl3.m3u8",
       "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/ottawasenatorsvsmontrealcanadiens.png",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtoncapitalsvsvancouvercanucks.png",
       "source_page": "https://roxiestreams.info/nhl-streams-3"
-    },
-    {
-      "title": "Winnipeg Jets vs. Anaheim Ducks",
-      "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/winnipegjetsvsanaheimducks.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-5"
     }
   ]
 }
