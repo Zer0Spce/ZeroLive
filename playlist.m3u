@@ -1,3 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Washington Capitals vs. Vancouver Canucks" tvg-id="washingtoncapitalsvsvancouvercanucks" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtoncapitalsvsvancouvercanucks.png" group-title="NHL",Washington Capitals vs. Vancouver Canucks
-https://admin2.formaturamaxi.com.br/nhl3.m3u8
+#EXTINF:-1 tvg-name="Chicago Blackhawks vs. Pittsburgh Penguins" tvg-id="chicagoblackhawksvspittsburghpenguins" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chicagoblackhawksvspittsburghpenguins.png" group-title="NHL",Chicago Blackhawks vs. Pittsburgh Penguins
+https://admin2.formaturamaxi.com.br/nhl6.m3u8
+#EXTINF:-1 tvg-name="Colorado Avalanche vs. St. Louis Blues" tvg-id="coloradoavalanchevsstlouisblues" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/coloradoavalanchevsstlouisblues.png" group-title="NHL",Colorado Avalanche vs. St. Louis Blues
+https://admin2.formaturamaxi.com.br/nhl7.m3u8
+#EXTINF:-1 tvg-name="Edmonton Oilers vs. Minnesota Wild" tvg-id="edmontonoilersvsminnesotawild" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/edmontonoilersvsminnesotawild.png" group-title="NHL",Edmonton Oilers vs. Minnesota Wild
+https://admin2.formaturamaxi.com.br/nhl9.m3u8
+#EXTINF:-1 tvg-name="Nashville Predators vs. Calgary Flames" tvg-id="nashvillepredatorsvscalgaryflames" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/nashvillepredatorsvscalgaryflames.png" group-title="NHL",Nashville Predators vs. Calgary Flames
+https://admin2.formaturamaxi.com.br/nhl8.m3u8
+#EXTINF:-1 tvg-name="Philadelphia Flyers vs. Winnipeg Jets" tvg-id="philadelphiaflyersvswinnipegjets" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/philadelphiaflyersvswinnipegjets.png" group-title="NHL",Philadelphia Flyers vs. Winnipeg Jets
+https://admin2.formaturamaxi.com.br/nhl5.m3u8
