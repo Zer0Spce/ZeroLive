@@ -1,41 +1,13 @@
 {
-  "updated_at_utc": "2026-12-09T01:36:11.624459+00:00",
-  "stream_count": 5,
-  "events": 5,
+  "updated_at_utc": "2026-12-10T23:43:43.519228+00:00",
+  "stream_count": 1,
+  "events": 1,
   "entries": [
     {
-      "title": "Chicago Blackhawks vs. Pittsburgh Penguins",
-      "url": "https://admin2.formaturamaxi.com.br/nhl6.m3u8",
+      "title": "Washington Capitals vs. Seattle Kraken",
+      "url": "https://tedesco.formaturamaxi.com.br/nhl5.m3u8",
       "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/chicagoblackhawksvspittsburghpenguins.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-6"
-    },
-    {
-      "title": "Colorado Avalanche vs. St. Louis Blues",
-      "url": "https://admin2.formaturamaxi.com.br/nhl7.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/coloradoavalanchevsstlouisblues.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-7"
-    },
-    {
-      "title": "Edmonton Oilers vs. Minnesota Wild",
-      "url": "https://admin2.formaturamaxi.com.br/nhl9.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/edmontonoilersvsminnesotawild.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-9"
-    },
-    {
-      "title": "Nashville Predators vs. Calgary Flames",
-      "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/nashvillepredatorsvscalgaryflames.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-8"
-    },
-    {
-      "title": "Philadelphia Flyers vs. Winnipeg Jets",
-      "url": "https://admin2.formaturamaxi.com.br/nhl5.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/philadelphiaflyersvswinnipegjets.png",
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/washingtoncapitalsvsseattlekraken.png",
       "source_page": "https://roxiestreams.info/nhl-streams-5"
     }
   ]
