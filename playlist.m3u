@@ -1,5 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Angers SCO vs. Strasbourg" tvg-id="angersscovsstrasbourg" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/angersscovsstrasbourg.png" group-title="Soccer",Angers SCO vs. Strasbourg
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlistR1080p.m3u8
-#EXTINF:-1 tvg-name="Le Havre vs. Le Mans" tvg-id="lehavrevslemans" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/lehavrevslemans.png" group-title="Soccer",Le Havre vs. Le Mans
+#EXTINF:-1 tvg-name="Benfica vs. Tondela" tvg-id="benficavstondela" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/benficavstondela.png" group-title="Soccer",Benfica vs. Tondela
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
