@@ -1,5 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Carolina Hurricanes vs. Utah Mammoth" tvg-id="carolinahurricanesvsutahmammoth" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/carolinahurricanesvsutahmammoth.png" group-title="NHL",Carolina Hurricanes vs. Utah Mammoth
-https://admin2.formaturamaxi.com.br/nhl8.m3u8
-#EXTINF:-1 tvg-name="Benfica vs. Tondela" tvg-id="benficavstondela" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/benficavstondela.png" group-title="Soccer",Benfica vs. Tondela
+#EXTINF:-1 tvg-name="Stade Bordelais vs. Lorient" tvg-id="stadebordelaisvslorient" tvg-logo="https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/stadebordelaisvslorient.png" group-title="Soccer",Stade Bordelais vs. Lorient
 https://bein-esp-xumo.amagi.tv/playlist.m3u8

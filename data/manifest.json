@@ -1,21 +1,14 @@
 {
-  "updated_at_utc": "2026-12-18T03:38:24.259681+00:00",
-  "stream_count": 2,
-  "events": 2,
+  "updated_at_utc": "2026-12-18T17:57:48.373699+00:00",
+  "stream_count": 1,
+  "events": 1,
   "entries": [
     {
-      "title": "Carolina Hurricanes vs. Utah Mammoth",
-      "url": "https://admin2.formaturamaxi.com.br/nhl8.m3u8",
-      "category": "NHL",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/carolinahurricanesvsutahmammoth.png",
-      "source_page": "https://roxiestreams.info/nhl-streams-8"
-    },
-    {
-      "title": "Benfica vs. Tondela",
+      "title": "Stade Bordelais vs. Lorient",
       "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
       "category": "Soccer",
-      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/benficavstondela.png",
-      "source_page": "https://roxiestreams.info/soccer-streams-11"
+      "logo": "https://raw.githubusercontent.com/Zer0Spce/ZeroLive/main/assets/thumbnails/stadebordelaisvslorient.png",
+      "source_page": "https://roxiestreams.info/soccer-streams-2"
     }
   ]
 }
